@@ -1,5 +1,23 @@
-.venv/
+
+# Python
 __pycache__/
-*.pyc
-.streamlit/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
+*.tmp
